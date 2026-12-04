@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="Data Structures &amp; Algorithms: Built from scratch in Java">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.t{font-size:19px;font-weight:700;fill:#f5f0ff}
+.s{font-size:13px;font-weight:600;fill:#BFA5FF}
+.body{font-size:13px;fill:#c9bfdc}
+.chip{font-size:11.5px;font-weight:600;fill:#BFA5FF}
+.go{font-size:13px;font-weight:700;fill:#F0A9CC}
+
+
+.arrow{animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+</style>
+<g>
+<rect x="1" y="1" width="418" height="174" rx="14" fill="#1f1729" stroke="#3b2d4f" stroke-width="1.5"/>
+<rect x="1" y="1" width="6" height="174" rx="3" fill="#BFA5FF"/>
+<text x="24" y="40" class="t">🧮  Data Structures &amp; Algorithms</text>
+<text x="24" y="62" class="s">Built from scratch in Java</text>
+<text x="24" y="92" class="body">Generic arrays, lists, stacks, queues, trees and graphs</text><text x="24" y="112" class="body">with unit tests, BFS/DFS and a learning guide.</text>
+<rect x="24" y="128" width="43" height="24" rx="12" fill="#2c2140"/><text x="45" y="144" text-anchor="middle" class="chip">Java</text><rect x="74.8" y="128" width="50" height="24" rx="12" fill="#2c2140"/><text x="100" y="144" text-anchor="middle" class="chip">Maven</text><rect x="132.8" y="128" width="50" height="24" rx="12" fill="#2c2140"/><text x="158" y="144" text-anchor="middle" class="chip">JUnit</text><rect x="190.8" y="128" width="79" height="24" rx="12" fill="#2c2140"/><text x="230" y="144" text-anchor="middle" class="chip">BFS / DFS</text>
+<g class="arrow"><text x="392" y="40" text-anchor="end" class="go">View →</text></g>
+</g>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="176" viewBox="0 0 420 176" role="img" aria-label="UniBus: University bus booking system">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif}
+.t{font-size:19px;font-weight:700;fill:#24133d}
+.s{font-size:13px;font-weight:600;fill:#7c4ddb}
+.body{font-size:13px;fill:#57506a}
+.chip{font-size:11.5px;font-weight:600;fill:#7c4ddb}
+.go{font-size:13px;font-weight:700;fill:#c2477f}
+
+
+.arrow{animation:nudge 1.6s ease-in-out infinite}
+@keyframes nudge{0%,100%{transform:translateX(0)}50%{transform:translateX(4px)}}
+</style>
+<g>
+<rect x="1" y="1" width="418" height="174" rx="14" fill="#ffffff" stroke="#e4dcf5" stroke-width="1.5"/>
+<rect x="1" y="1" width="6" height="174" rx="3" fill="#7c4ddb"/>
+<text x="24" y="40" class="t">🚌  UniBus</text>
+<text x="24" y="62" class="s">University bus booking system</text>
+<text x="24" y="92" class="body">Students and staff book seats online. Drivers get</text><text x="24" y="112" class="body">their pickup lists, admins run trips from a dashboard.</text>
+<rect x="24" y="128" width="36" height="24" rx="12" fill="#f3eefc"/><text x="42" y="144" text-anchor="middle" class="chip">PHP</text><rect x="67.6" y="128" width="57" height="24" rx="12" fill="#f3eefc"/><text x="96" y="144" text-anchor="middle" class="chip">SQLite</text><rect x="132.8" y="128" width="72" height="24" rx="12" fill="#f3eefc"/><text x="169" y="144" text-anchor="middle" class="chip">HTML/CSS</text><rect x="212.4" y="128" width="86" height="24" rx="12" fill="#f3eefc"/><text x="255" y="144" text-anchor="middle" class="chip">JavaScript</text>
+<g class="arrow"><text x="392" y="40" text-anchor="end" class="go">View →</text></g>
+</g>
+</svg>
