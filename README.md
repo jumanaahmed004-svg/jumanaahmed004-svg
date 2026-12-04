@@ -104,7 +104,6 @@ Prototype Arduino circuits with sensors and actuators in Tinkercad. Practice sub
   <br>
   <a href="https://dev.mysql.com/doc/" title="MySQL"><img src="./assets/skills/mysql.png" width="56" alt="MySQL"></a>
   <a href="https://scikit-learn.org/stable/" title="scikit-learn"><img src="./assets/skills/scikit-learn.png" width="56" alt="scikit-learn"></a>
-  <a href="https://www.mathworks.com/help/matlab/" title="MATLAB"><img src="./assets/skills/matlab.png" width="56" alt="MATLAB"></a>
   <a href="https://docs.arduino.cc" title="Arduino"><img src="./assets/skills/arduino.png" width="56" alt="Arduino"></a>
   <a href="https://help.figma.com" title="Figma"><img src="./assets/skills/figma.png" width="56" alt="Figma"></a>
   <a href="https://git-scm.com/doc" title="Git"><img src="./assets/skills/git.png" width="56" alt="Git"></a>
